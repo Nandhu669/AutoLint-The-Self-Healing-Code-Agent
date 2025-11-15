@@ -1,0 +1,13 @@
+# Secrets (NEVER UPLOAD THESE)
+.env
+
+# Python Junk
+__pycache__/
+*.pyc
+
+# Virtual Environment
+venv/
+.venv/
+
+# Logs
+*.log
